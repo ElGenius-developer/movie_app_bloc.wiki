@@ -1,1 +1,1 @@
-[s](https://github.com/ElGenius-developer/movie_app_bloc/blob/main/Screenshot_2021-03-06-03-25-10-13_5b6ed6e36acb80b96aa8e950f0e63126.jpg)
+![](https://github.com/ElGenius-developer/movie_app_bloc/blob/main/Screenshot_2021-03-06-03-25-10-13_5b6ed6e36acb80b96aa8e950f0e63126.jpg)
